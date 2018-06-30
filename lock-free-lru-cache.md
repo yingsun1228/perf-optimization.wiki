@@ -27,4 +27,4 @@
 - DoublyBufferedData如何确保读线程能读切换后最新的前台? 请参考brpc对的讲解[DoublyBufferedData](https://github.com/brpc/brpc/blob/master/docs/cn/lalb.md)
 
 #### cache结构图
-- 请查看流程图[lock-free-lru-cache](https://github.com/yingsun1228/perf-optimization/blob/master/img/lock-free-lru-cache.png)
+- 请查看流程图(建议放大150%查看)[lock-free-lru-cache](https://github.com/yingsun1228/perf-optimization/blob/master/img/lock-free-lru-cache.png)
