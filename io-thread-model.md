@@ -2,7 +2,7 @@
 
 #### 简介
 - 此博文由简而难的介绍IO网络模型reactor、half sync/half reactor、proactor、leader/followers的工作原理以及优缺点
-- TODO：准备知识
+- 准备知识：[同步异步IO](https://segmentfault.com/a/1190000003063859?utm_source=Weibo&utm_medium=shareLink&utm_campaign=socialShare&from=timeline&isappinstalled=0)
 
 #### Reactor
 ##### 执行时序
